@@ -1,10 +1,11 @@
 fetch('release.json',{cache:'no-store'}).then(r=>r.json()).then(release=>{
- document.querySelector('#date').textContent='· '+release.date.split('-').reverse().join('/')
+ const version='1.2.'+release.run
+ document.querySelector('#date').textContent='· v'+version+' · '+release.date.split('-').reverse().join('/')
  for(const key of ['windows','mac']){
   const item=release[key],card=document.getElementById(key)
   const link=card.querySelector('a')
   link.href+='?build='+item.sha256.slice(0,12)
-  card.querySelector('.size').textContent='· '+(item.bytes/1048576).toFixed(2).replace('.',',')+' MB'
+  card.querySelector('.size').textContent='· v'+version+' · '+(item.bytes/1048576).toFixed(2).replace('.',',')+' MB'
   const button=card.querySelector('button')
   button.hidden=false
   button.onclick=async()=>{
