@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-25",
-  "run": 13,
+  "date": "2026-12-28",
+  "run": 14,
   "windows": {
-    "bytes": 2277439,
-    "sha256": "bf697a989faa8e5b3193b8699f68f8687f6c088cfaf00688fb0c704957af8ed6"
+    "bytes": 2299000,
+    "sha256": "9b770a1032e8e88716cc029aa56b32da26297fb712b562a68af2e078425d0a35"
   },
   "mac": {
-    "bytes": 513760,
-    "sha256": "aefdafbc03795800ef4b5e62ddfa3a5953249c7742f8ed17efc7ac6d33ecb755"
+    "bytes": 574548,
+    "sha256": "2c4c9b8480a5f565c72a5109fccddbc306ec1409380b80165f66904675c07387"
   }
 }
